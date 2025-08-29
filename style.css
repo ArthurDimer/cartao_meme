@@ -1,0 +1,66 @@
+* {
+margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #557ca6;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.meme-card {
+    width: 320px;
+    background: #f5f5dc;
+    border: 4px solid #333;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    text-align: center;
+    overflow: hidden;
+}
+
+.meme-card h1 {
+    background: #1854af;
+    color: white;
+    font-size: 1.3rem;
+    padding: 8px;
+}
+
+.meme-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 3px solid #333;
+}
+
+.meme-card h3 {
+    background: #171058;
+    color: white;
+    font-size: 1rem;
+    padding: 6px;
+}
+
+.meme-card p {
+    font-size: 0.9rem;
+    padding: 10px;
+    text-align: justify;
+    color: #333;
+}
+
+footer{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #aaa;
+}
